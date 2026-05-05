@@ -1,8 +1,8 @@
 {
-  "name": "collaborative-graphics-editor",
+  "name": "onelock-artboard",
   "version": "1.0.0",
   "private": true,
-  "description": "MERN collaborative graphics editor prototype with file-level edit locking",
+  "description": "MERN OneLock Artboard prototype with file-level edit locking",
   "workspaces": [
     "client",
     "server"
@@ -18,5 +18,10 @@
   },
   "devDependencies": {
     "concurrently": "^9.1.2"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "google-auth-library": "^10.6.2",
+    "jsonwebtoken": "^9.0.3"
   }
 }

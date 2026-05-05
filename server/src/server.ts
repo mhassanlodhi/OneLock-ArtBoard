@@ -1,11 +1,19 @@
-import "dotenv/config";
+import dotenv from "dotenv";
 import os from "node:os";
 import http from "http";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
 import { Server } from "socket.io";
 import { createApp } from "./app.js";
 import { connectDb } from "./config/db.js";
 import { registerSockets } from "./sockets/registerSockets.js";
 import { setIo } from "./realtime/hub.js";
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+// Load env from repo root to avoid workspace cwd differences.
+dotenv.config({ path: path.resolve(__dirname, "../../.env") });
+// Also allow a server-local .env override if present.
+dotenv.config();
 
 /** Default 5050: macOS often uses 5000 for AirPlay Receiver, which can return 403 to HTTP. */
 const PORT = Number(process.env.SERVER_PORT ?? 5050);

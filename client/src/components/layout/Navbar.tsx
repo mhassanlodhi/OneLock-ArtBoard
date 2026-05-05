@@ -13,7 +13,7 @@ export function Navbar() {
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
         <Link to="/dashboard" className="flex items-center gap-2 text-lg font-semibold tracking-tight text-white">
           <span className="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-sky-600 text-sm font-bold">CG</span>
-          Collab Graphics
+          OneLock Artboard
         </Link>
         <nav className="flex flex-wrap items-center gap-1">
           <NavLink to="/dashboard" className={linkClass}>

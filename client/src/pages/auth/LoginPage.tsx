@@ -51,7 +51,7 @@ export function LoginPage() {
     <div className="flex min-h-screen flex-col items-center justify-center bg-slate-950 px-4 text-slate-100">
       <div className="w-full max-w-md rounded-2xl border border-slate-800 bg-slate-900/40 p-8 shadow-xl shadow-slate-950/50">
         <h1 className="text-2xl font-semibold tracking-tight">Sign in</h1>
-        <p className="mt-2 text-sm text-slate-400">Collaborative Graphics Editor prototype</p>
+        <p className="mt-2 text-sm text-slate-400">OneLock Artboard prototype</p>
         <form className="mt-8 space-y-4" onSubmit={onSubmit}>
           <div>
             <label className="block text-xs font-medium text-slate-400">Email</label>

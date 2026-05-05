@@ -1,0 +1,11 @@
+services:
+  mongo:
+    image: mongo:7
+    ports:
+      - "27017:27017"
+    volumes:
+      - collab_graphics_mongo_data:/data/db
+    restart: unless-stopped
+
+volumes:
+  collab_graphics_mongo_data:

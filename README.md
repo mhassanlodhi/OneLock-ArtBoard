@@ -28,9 +28,12 @@ npm install
 
 ```bash
 cp .env.example .env
+cp client/.env.example client/.env
 ```
 
-At minimum, set: `SERVER_PORT`, `MONGODB_URI`, `JWT_SECRET`. For Google sign-in/Drive connect, also set `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, and the client-side `VITE_GOOGLE_CLIENT_ID`.
+Never commit `.env` or `client/.env` — they are gitignored. Only edit the local copies; keep placeholders in `*.env.example`.
+
+At minimum, set: `SERVER_PORT`, `MONGODB_URI`, `JWT_SECRET`. For Google sign-in/Drive connect, also set `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, and the client-side `VITE_GOOGLE_CLIENT_ID` in `client/.env`.
 
 3. Start MongoDB (recommended for local demos):
 
@@ -54,7 +57,7 @@ Tip: `SERVER_PORT` defaults to `5050` to avoid macOS AirPlay Receiver issues on 
 
 ## Environment (minimum)
 
-Copy `.env.example` to `.env` in the repository root.
+Copy `.env.example` to `.env` in the repository root, and `client/.env.example` to `client/.env`. Do not commit either file.
 
 - `SERVER_PORT` (default: `5050`)
 - `MONGODB_URI`

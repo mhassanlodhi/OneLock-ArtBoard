@@ -1,3 +1,4 @@
+# Local MongoDB for development — matches MONGODB_URI in .env.example
 services:
   mongo:
     image: mongo:7

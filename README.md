@@ -2,6 +2,8 @@
 
 A course-style MERN prototype for a collaborative graphics editor with backend-enforced, **file-level single-editor locking**. Multiple users can view presence and live canvas updates, but **only the lock holder** can save/modify a design file.
 
+**Repository:** [github.com/mhassanlodhi/OneLock-ArtBoard](https://github.com/mhassanlodhi/OneLock-ArtBoard)
+
 ## Project Summary
 
 - Collaborative canvas with backend-enforced, file-level **single-editor locking**.

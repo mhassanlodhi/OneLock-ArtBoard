@@ -81,5 +81,18 @@ Optional:
 - `GOOGLE_CLIENT_ID` (server) and `VITE_GOOGLE_CLIENT_ID` (client) for Google Sign-In
 - Drive connect:
   - `GOOGLE_DRIVE_REDIRECT_URI`
-- `GOOGLE_DRIVE_CLIENT_ID` / `GOOGLE_DRIVE_CLIENT_SECRET` (or reuse `GOOGLE_*` defaults)
+  - `GOOGLE_DRIVE_CLIENT_ID` / `GOOGLE_DRIVE_CLIENT_SECRET` (or reuse `GOOGLE_*` defaults)
+
+## Demo accounts (after seed)
+
+| Email | Password | Role |
+|-------|----------|------|
+| `alice@demo.local` | `demo123` | Project owner |
+| `bob@demo.local` | `demo123` | Collaborator |
+
+## Architecture notes
+
+- **File lock:** Only one user holds the edit lock per design file; others receive read-only canvas updates.
+- **Realtime:** Socket.IO rooms are scoped per file; presence and canvas patches broadcast to viewers.
+- **Auth:** JWT in `Authorization` header for REST; socket handshake passes the same token.
 

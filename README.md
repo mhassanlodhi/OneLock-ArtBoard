@@ -57,6 +57,18 @@ npm run dev
 
 Tip: `SERVER_PORT` defaults to `5050` to avoid macOS AirPlay Receiver issues on `5000`.
 
+## NPM scripts
+
+| Script | Description |
+|--------|-------------|
+| `npm run dev` | Start server and client concurrently |
+| `npm run dev:client` | Start Vite dev server only |
+| `npm run dev:server` | Start Express API only |
+| `npm run build` | Build client and server for production |
+| `npm run start` | Run production server |
+| `npm run seed` | Seed demo users and projects |
+| `npm run test` | Run server integration tests |
+
 ## Environment (minimum)
 
 Copy `.env.example` to `.env` in the repository root, and `client/.env.example` to `client/.env`. Do not commit either file.

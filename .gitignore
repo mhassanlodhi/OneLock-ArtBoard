@@ -8,6 +8,11 @@ build/
 !**/.env.example
 client/.env
 server/.env
+credentials.json
+*.pem
+*.key
+*.p12
+*.pfx
 *.log
 .DS_Store
 coverage/
